@@ -9,6 +9,7 @@
     "name": "sample-expo-kit-cause-pots",
     "slug": "sample-expo-kit-cause-pots",
     "android": {
+      "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW"],
       "package": "com.anonymous.sample_expo_kit_cause_pots"
     },
     "plugins": [

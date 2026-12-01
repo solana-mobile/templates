@@ -9,6 +9,7 @@
     "name": "sample-expo-kit-privy",
     "slug": "sample-expo-kit-privy",
     "android": {
+      "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW"],
       "package": "com.anonymous.sample_expo_kit_privy"
     },
     "plugins": [
