@@ -9,6 +9,7 @@
     "name": "expo-kit-pinocchio",
     "slug": "expo-kit-pinocchio",
     "android": {
+      "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW"],
       "package": "com.anonymous.expo_kit_pinocchio"
     },
     "plugins": [
